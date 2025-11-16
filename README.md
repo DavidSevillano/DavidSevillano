@@ -1,5 +1,5 @@
 <div align="center">
-<h1><strong>Hola! Soy David Sevillano</strong> <img src = "https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width = 30px></h1>
+<h1><strong>Hola! Soy David Sevillano Domínguez</strong> <img src = "https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width = 30px></h1>
   
 </div>
 
